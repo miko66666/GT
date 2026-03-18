@@ -1,0 +1,9 @@
+
+clear
+echo "=================="
+echo "202325170223--guoting"
+echo "=================="
+sleep 5
+echo "202325170223--guoting"
+echo host name is :$HOSTNAME
+date
